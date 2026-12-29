@@ -53,3 +53,10 @@ bash scripts/ci/test-elevation-gaps.sh
 ```
 
 Data sources and third-party code: [CREDITS.md](CREDITS.md).
+
+## License
+
+Copyright 2026 vikdiel. Licensed under the [Apache License 2.0](LICENSE).
+
+Exceptions: LibTessDotNet keeps its own license (SGI Free Software License B 2.0). Downloaded map data and Synty assets
+are subject to their own terms, see [CREDITS.md](CREDITS.md).
