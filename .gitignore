@@ -1,0 +1,28 @@
+# Unity generated content
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+.DS_Store
+node_modules/
+
+# Third-party art (licensed, must not be published) and the catalog that references it
+/Assets/Synty/
+/Assets/Synty.meta
+/Assets/StoryCycling/WorldGenCatalog/
+/Assets/StoryCycling/WorldGenCatalog.meta
+
+# Route source data and generated worlds stay local
+/Assets/StreamingAssets/
+/Assets/StreamingAssets.meta
+/Assets/StoryCycling/WorldGenData/
+/Assets/StoryCycling/WorldGenData.meta
+/Assets/StoryCycling/Generated/
+/Assets/StoryCycling/Generated.meta
+/Assets/StoryCycling/Scenes/
+/Assets/StoryCycling/Scenes.meta
